@@ -17,6 +17,7 @@ The game is an original fictional journey inspired by Loy Krathong. It does not 
 - Learn the current's momentum and steer with small, timely strokes.
 - Reach the final landing with a calm, readable play experience on desktop or touch screens.
 
+**Play online:** [The Lantern Tide](https://aishwarya-gupta18.github.io/the-lantern-tide/) · **Public repository:** [GitHub](https://github.com/Aishwarya-Gupta18/the-lantern-tide)
 ## Play
 
 1. Select **Begin the crossing**.

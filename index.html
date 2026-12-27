@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#071822" />
+    <meta name="description" content="Guide a tiny candle float through a moonlit river in this gentle, original game inspired by Thailand’s Loy Krathong festival." />
+    <title>The Lantern Tide — a river of small lights</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="masthead">
+        <a class="wordmark" href="#top" aria-label="The Lantern Tide home">
+          <span class="wordmark-mark" aria-hidden="true">✳</span>
+          <span>STILLWATER <i>STUDIO</i></span>
+        </a>
+        <button class="about-link" id="aboutButton" type="button">A note on the festival <span aria-hidden="true">↗</span></button>
+      </header>
+
+      <section class="game-layout" id="top" aria-label="The Lantern Tide game">
+        <div class="intro-rail">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> A SMALL RIVER JOURNEY</p>
+          <h1>The<br /><em>Lantern</em><br />Tide<span class="title-period">.</span></h1>
+          <p class="deck">A candle, a current,<br />and the room to let go.</p>
+          <div class="rail-rule"></div>
+          <p class="festival-tag">INSPIRED BY <strong>LOY KRATHONG</strong><br /><span>Thailand · Full moon evening</span></p>
+          <div class="seal" aria-hidden="true"><span>MAKE A<br />LITTLE<br />LIGHT</span><b>✳</b></div>
+        </div>
+
+        <div class="play-column">
+          <div class="game-window" id="gameWindow">
+            <canvas id="gameCanvas" width="1120" height="680" aria-label="Moonlit river game. Drag across the water to draw a current and guide the floating candle." role="img"></canvas>
+            <div class="canvas-grain" aria-hidden="true"></div>
+
+            <div class="hud" id="hud" aria-live="polite">
+              <div class="hud-left">
+                <span class="hud-label">CROSSING</span>
+                <span class="hud-value" id="roundValue">01 <i>/ 03</i></span>
+              </div>
+              <div class="journey-track" aria-label="Journey progress"><span id="journeyProgress"></span></div>
+              <div class="hud-right">
+                <span class="hud-label">PETALS</span>
+                <span class="hud-value" id="petalValue">00</span>
+              </div>
+              <div class="hud-wicks" aria-label="Remaining candle wicks"><span class="hud-label">WICKS</span><span id="wickValue">●●●●</span></div>
+              <button class="pause-button" id="pauseButton" aria-label="Pause game" type="button">Ⅱ</button>
+            </div>
+
+            <div class="overlay intro-overlay" id="introOverlay">
+              <div class="intro-card">
+                <div class="card-kicker"><span>FIELD NOTE 01</span><span>00:01 AM</span></div>
+                <div class="card-flower" aria-hidden="true">✳</div>
+                <p class="card-label">THE RIVER IS LISTENING</p>
+                <h2>Give the water<br /><em>a little direction.</em></h2>
+                <p class="card-copy">Draw a breeze across the river. Your little float will follow it. Gather blossoms, mind the reeds, and find the lantern-lit landing.</p>
+                <button class="primary-button" id="startButton" type="button">Begin the crossing <span aria-hidden="true">↗</span></button>
+                <p class="card-hint">MOUSE / TOUCH: DRAW A CURRENT <span>·</span> ARROWS: NUDGE</p>
+              </div>
+            </div>
+
+            <div class="overlay note-overlay hidden" id="noteOverlay" role="dialog" aria-modal="true" aria-labelledby="noteTitle">
+              <div class="note-card">
+                <button class="close-button" id="closeNoteButton" type="button" aria-label="Close festival note">×</button>
+                <p class="card-label">BEHIND THE LIGHTS</p>
+                <h2 id="noteTitle">A note on<br /><em>Loy Krathong</em></h2>
+                <p class="note-copy">Loy Krathong is a Thai festival observed on the full moon of the twelfth lunar month. People gather near waterways and float a small decorated offering, or <i>krathong</i>. Its meanings and customs vary by place and community.</p>
+                <p class="note-copy">This game is a quiet, fictional river journey inspired by that tradition. It is not a depiction of a specific ceremony. The real waterways matter: many modern celebrations encourage floats made with care for the environment.</p>
+                <p class="note-source">READ MORE<br /><a href="https://thailand.go.th/public/useful-information-detail/how-loy-krathong-is-celebrated" target="_blank" rel="noreferrer">Thailand.go.th · How Loy Krathong Is Celebrated ↗</a><br /><a href="https://thailandfoundation.mfa.go.th/en/content/96682-loy-krathing-festival?cate=5d83123615e39c1d34003a35" target="_blank" rel="noreferrer">Thailand Foundation · Loy Krathong Festival ↗</a></p>
+              </div>
+            </div>
+
+            <div class="overlay state-overlay hidden" id="stateOverlay" aria-live="polite">
+              <div class="state-card">
+                <div class="state-symbol" id="stateSymbol">✳</div>
+                <p class="card-label" id="stateKicker">THE RIVER REMEMBERS</p>
+                <h2 id="stateTitle">A light<br /><em>found its way.</em></h2>
+                <p class="state-copy" id="stateCopy">Three crossings, one shared glow.</p>
+                <div class="score-line"><span>JOURNEY SCORE</span><strong id="finalScore">00</strong></div>
+                <button class="primary-button" id="againButton" type="button">Float again <span aria-hidden="true">↗</span></button>
+                <p class="card-hint">A QUIET JOURNEY IS ALWAYS HERE WHEN YOU NEED IT.</p>
+              </div>
+            </div>
+
+            <div class="overlay pause-overlay hidden" id="pauseOverlay" aria-live="polite">
+              <div class="pause-card"><span class="pause-glyph">Ⅱ</span><p class="card-label">THE WATER CAN WAIT</p><h2>Take a breath.</h2><button class="primary-button" id="resumeButton" type="button">Return to the river <span aria-hidden="true">↗</span></button><p class="card-hint">PRESS SPACE TO RESUME</p></div>
+            </div>
+
+            <div class="toast" id="toast" aria-live="polite"></div>
+          </div>
+
+          <div class="controls-bar">
+            <div class="control-hint"><span class="control-icon mouse-icon" aria-hidden="true">↘</span><span><b>DRAW A CURRENT</b><small>Click and drag across the water</small></span></div>
+            <div class="control-hint"><span class="control-icon keys-icon" aria-hidden="true">↑<br />← ↓ →</span><span><b>NUDGE YOUR FLOAT</b><small>Arrow keys give a small push</small></span></div>
+            <div class="control-note"><span class="mini-flame" aria-hidden="true">✦</span><span>LIGHT TRAVELS<br />BETTER TOGETHER</span></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="page-footer"><span>AN ORIGINAL SMALL GAME BY STILLWATER STUDIO</span><span>LET THE CURRENT CARRY WHAT IT CAN <b>✳</b></span></footer>
+    </main>
+    <script src="src/game.js" defer></script>
+  </body>
+</html>

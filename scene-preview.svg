@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" role="img" aria-labelledby="title desc">
+  <title id="title">The Lantern Tide — illustrated scene preview</title>
+  <desc id="desc">A tiny candle float and a hand-drawn current cross a moonlit river between lantern-lit temple silhouettes, blossoms, and reeds.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#10232e"/><stop offset=".46" stop-color="#1b3940"/><stop offset="1" stop-color="#153b3c"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#255052"/><stop offset=".6" stop-color="#194447"/><stop offset="1" stop-color="#123438"/></linearGradient>
+    <radialGradient id="moonGlow"><stop stop-color="#eed7a4" stop-opacity=".28"/><stop offset="1" stop-color="#eed7a4" stop-opacity="0"/></radialGradient>
+    <radialGradient id="floatGlow"><stop stop-color="#ffca7b" stop-opacity=".46"/><stop offset="1" stop-color="#ffca7b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1120" height="680" fill="url(#sky)"/>
+  <g fill="#f1dfb3" opacity=".65"><circle cx="75" cy="57" r="1.5"/><circle cx="163" cy="107" r="1"/><circle cx="239" cy="45" r="1.7"/><circle cx="315" cy="84" r="1"/><circle cx="414" cy="31" r="1.3"/><circle cx="494" cy="108" r="1.6"/><circle cx="578" cy="62" r="1"/><circle cx="665" cy="34" r="1.4"/><circle cx="736" cy="91" r="1"/><circle cx="940" cy="54" r="1.6"/><circle cx="1032" cy="115" r="1.2"/></g>
+  <circle cx="837" cy="103" r="128" fill="url(#moonGlow)"/><circle cx="837" cy="103" r="27" fill="#e9d8ab"/>
+  <g fill="#11282d" opacity=".86"><path d="M45 138h157v46H45zM55 121h137v17H55zM73 108h101v13H73zM90 87h67v21H90zM30 128l94-28 94 28-20 1-74-20-73 20zM42 111l82-25 82 25-18 1-64-18-64 18zM57 96l67-22 67 22-15 1-52-16-52 16z"/><path d="M891 155h132v45H891zM899 139h116v16H899zM916 126h82v13h-82zM934 105h47v21h-47zM877 146l80-25 80 25-17 1-63-18-63 18zM889 130l68-23 68 23-14 1-54-17-54 17zM903 114l54-20 54 20-12 1-42-15-42 15z"/></g>
+  <path d="M0 183q126-30 254-6 136 16 258-8 146-21 267 11 185 21 341-13v70H0Z" fill="#11282c"/><rect y="226" width="1120" height="420" fill="url(#water)"/><path d="M802 225h71l139 399H724Z" fill="#e7cf9f" opacity=".08"/>
+  <g fill="none" stroke="#c5d6c2" stroke-opacity=".18"><path d="M62 285q31-5 66 0M177 331q35-5 71 0M332 259q25-5 56 0M448 538q42-5 75 0M566 296q31-5 65 0M705 371q38-5 74 0M901 523q30-5 63 0M102 488q33-5 67 0M761 269q42-5 82 0M308 391q26-4 56 0"/><path d="M211 553q47-5 84 0M483 356q24-4 46 0M620 493q40-5 69 0M969 416q29-5 61 0M34 421q31-5 61 0" stroke="#e5cf9e" stroke-opacity=".2"/></g>
+  <g fill="#e3ad69" opacity=".8"><circle cx="35" cy="220" r="2"/><circle cx="165" cy="221" r="2"/><circle cx="295" cy="215" r="2"/><circle cx="425" cy="222" r="2"/><circle cx="555" cy="214" r="2"/><circle cx="685" cy="224" r="2"/><circle cx="815" cy="216" r="2"/><circle cx="945" cy="221" r="2"/><circle cx="1075" cy="211" r="2"/></g>
+  <g fill="#0c2728" opacity=".86"><ellipse cx="325" cy="492" rx="56" ry="18"/><ellipse cx="775" cy="296" rx="48" ry="16"/><ellipse cx="545" cy="492" rx="58" ry="18"/></g>
+  <g fill="none" stroke="#608a75" stroke-width="2" stroke-linecap="round"><path d="M308 490q-10-39-24-59M314 490q2-50 4-70M320 493q18-43 31-65M331 493q34-37 45-47M764 296q-14-30-23-45M775 297q5-41 4-55M786 297q22-31 33-39M534 492q-9-40-20-55M545 492q5-44 9-67M555 494q18-39 34-51"/></g>
+  <g fill="#bca970"><ellipse cx="284" cy="430" rx="2.5" ry="7"/><ellipse cx="318" cy="421" rx="2.5" ry="7"/><ellipse cx="351" cy="431" rx="2.5" ry="7"/><ellipse cx="766" cy="251" rx="2.5" ry="7"/><ellipse cx="778" cy="242" rx="2.5" ry="7"/></g>
+  <g fill="#f0d2a0" stroke="#e8b979" stroke-width="1"><circle cx="274" cy="438" r="5"/><circle cx="565" cy="344" r="5"/><circle cx="840" cy="434" r="5"/><path d="M274 427q-5 7 0 11 5-4 0-11M265 438q7-5 11 0-4 5-11 0M274 449q-5-7 0-11 5 4 0 11M283 438q-7-5-11 0 4 5 11 0M565 333q-5 7 0 11 5-4 0-11M556 344q7-5 11 0-4 5-11 0M565 355q-5-7 0-11 5 4 0 11M574 344q-7-5-11 0 4 5 11 0M840 423q-5 7 0 11 5-4 0-11M831 434q7-5 11 0-4 5-11 0M840 445q-5-7 0-11 5 4 0 11M849 434q-7-5-11 0 4 5 11 0"/></g>
+  <path d="M173 388q72 28 136 16t115-18 105 13 114-13 128 17M198 424q66-32 130-12" fill="none" stroke="#b7ddcf" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 10" opacity=".68"/>
+  <g transform="translate(480 408) rotate(-5)"><ellipse rx="56" ry="56" fill="url(#floatGlow)"/><ellipse cy="13" rx="31" ry="9" fill="#e0cb94" opacity=".25"/><path d="M-23 1Q0 17 23 1l-9 8q-14 6-28 0Z" fill="#a86848"/><path d="M-23 1a23 7 0 0 1 46 0 23 7 0 0 1-46 0Z" fill="#d29b65"/><path d="M-14 2l-5 7M-7 3l-4 8M0 4v8M7 3l4 8M14 2l5 7" stroke="#c78658" stroke-width="1.2"/><ellipse cy="-3" rx="6.5" ry="4" fill="#d7bf8c"/><path d="M0-19Q10-8 0-7-10-7 0-19Z" fill="#f8cd7a"/><circle cy="-10" r="2" fill="#fff2be"/></g>
+  <g fill="none" stroke="#efd8a4" stroke-opacity=".55"><ellipse cx="480" cy="432" rx="43" ry="12"/><ellipse cx="480" cy="432" rx="57" ry="17" opacity=".35"/></g><g fill="#e8c77e"><circle cx="528" cy="381" r="2"/><circle cx="438" cy="444" r="1.8"/><circle cx="510" cy="461" r="2.2"/><circle cx="459" cy="365" r="1.5"/></g>
+  <path d="M0 610h1120v70H0Z" fill="#152c2b"/><g fill="none" stroke="#4c806a" stroke-width="2"><path d="M80 680q18-31 9-61M175 680q-5-34 10-58M272 680q24-28 12-57M863 680q-5-34 10-58M994 680q19-27 11-57"/></g>
+  <rect width="1120" height="64" fill="#081721" fill-opacity=".82"/>
+  <text x="26" y="24" fill="#98a9a3" font-family="monospace" font-size="9" letter-spacing="2">CROSSING</text><text x="26" y="47" fill="#efe9d5" font-family="monospace" font-size="20">01 <tspan fill="#899890" font-size="12">/ 03</tspan></text>
+  <path d="M121 36h796" stroke="#c0d2c5" stroke-opacity=".25"/><path d="M121 36h279" stroke="#b4d8b8" stroke-width="2"/>
+  <text x="944" y="24" fill="#98a9a3" font-family="monospace" font-size="9" letter-spacing="2">PETALS</text><text x="944" y="47" fill="#efe9d5" font-family="monospace" font-size="20">02</text>
+  <circle cx="1051" cy="31" r="14" fill="none" stroke="#dce2d5" stroke-opacity=".5"/><text x="1047" y="35" fill="#e4e5d9" font-family="monospace" font-size="10">Ⅱ</text>
+  <rect x=".5" y=".5" width="1119" height="679" fill="none" stroke="#b4c6b8" stroke-opacity=".24"/>
+</svg>

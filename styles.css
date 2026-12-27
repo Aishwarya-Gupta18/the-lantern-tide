@@ -113,7 +113,7 @@ h2 em { color: var(--gold); font-weight: 500; }
   .controls-bar { gap: 16px; }
   .control-note { display: none; }
 }
-@media (max-width: 680px) {
+@media (max-width: 760px) {
   .shell { width: calc(100% - 28px); }
   .masthead { height: 58px; }
   .wordmark { font-size: 9px; gap: 7px; }
